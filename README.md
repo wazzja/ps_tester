@@ -1,7 +1,25 @@
-rng.py generates numbers for the shell scripts
+# RNG Benchmark Suite
 
-range.sh runs the programm in the range of numbers starting from 1 to a range of 500 numbers and checks it with the linux_checker
+This project provides tools to generate random numbers and benchmark their performance using shell scripts.
 
-benchmark.sh default runs the programm with 100 and 500 generated numbers.
-You can also do "bash benchmark.sh x", where x is any number, to let it run with teh specfic range of x.
-You can then specify how often it should run to get an worst, average and best result for an specfic range.
+---
+
+## Overview
+
+- **`rng.py`**  
+  Generates random numbers for use by the shell scripts.
+
+- **`range.sh`**  
+  Runs the program over a range of numbers (from 1 up to 500 by default) and validates the output using the `linux_checker`.
+
+- **`benchmark.sh`**  
+  Benchmarks the program with different input sizes.
+
+---
+
+## Usage
+
+### Default Benchmark
+Run the default benchmark with:
+```bash
+bash benchmark.sh
